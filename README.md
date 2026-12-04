@@ -61,8 +61,12 @@ GPL-2.0-or-later
 
 ## Credits
 
-This extension was created by David Steeb in 2026 for [b13 GmbH, Stuttgart](https://b13.com).
+Phone Number was created by David Steeb and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=phone_number&utm_medium=readme), Stuttgart, Germany.
 
 Phone number parsing is powered by [libphonenumber-for-php-lite](https://github.com/giggsey/libphonenumber-for-php-lite).
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of our work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=phone_number&utm_medium=readme)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
