@@ -10,6 +10,10 @@ Formats raw phone numbers or `tel:` URIs (from TCA `type=link` with `allowedType
 composer req b13/phone-number
 ```
 
+This extension requires Composer. The version in the TYPO3 Extension Repository
+(TER) does not include the libphonenumber library, so installing it from there
+is not enough on its own.
+
 ## Usage
 
 Register the namespace in your Fluid template:
