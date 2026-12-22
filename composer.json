@@ -22,7 +22,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "phone_number",
-            "version": "1.0.2"
+            "version": "1.0.3"
         }
     }
 }
